@@ -1,6 +1,4 @@
 
-
-
 Here you can find all the implemented placeholder fields.
 
 `Format` The text can be colored using color/formatting codes. Otherwise it uses the original color or is plain white
@@ -78,49 +76,52 @@ Here you can find all the implemented placeholder fields.
 ## Inventory
 > `%inventory.<params>%`
 
-|Field                          |Placeholder                               |Format|Hide Line|Description                          |
-|-------------------------------|------------------------------------------|:----:|:-------:|-------------------------------------|
-|Empty inventory slots          |`%inventory.empty_slots%`                 |  ✔️  |   ✔️    |Get empty slots in inventory         |
-|Fishing Rod                    |`%inventory.fishing_rod.<fields>%`        |  ❌   |   ✔️    |Fishing rod data                     |
-|- Fishing Rod Name             |`%inventory.fishing_rod.name%`            |  ❌   |   ✔️    |Fishing rod name                     |
-|- Fishing Rod NBT Data         |`%inventory.fishing_rod.<key>%`           |  ✔️  |   ✔️    |Get fishing rod NBT data from key    |
-|Current Pet                    |`%inventory.pet.<fields>%`                |  ❌   |   ✔️    |Current pet data                     |
-|- Pet Name                     |`%inventory.pet.name%`                    |  ❌   |   ✔️    |Pet name                             |
-|- Pet Level                    |`%inventory.pet.level%`                   |  ✔️  |   ✔️    |Pet level                            |
-|- Pet Level Progress           |`%inventory.pet.level_progress%`          |  ✔️  |   ✔️    |Pet level percentage                 |
-|- Pet Rating                   |`%inventory.pet.rating%`                  |  ❌   |   ✔️    |Pet rating                           |
-|- Pet Rating Percentage        |`%inventory.pet.rating_percent%`          |  ✔️  |   ✔️    |Pet rating percentage                |
-|- Pet Rarity                   |`%inventory.pet.rarity%`                  |  ❌   |   ✔️    |Pet rarity                           |
-|- Pet Location Luck Percentage |`%inventory.pet.location_luck_percent%`   |  ✔️  |   ✔️    |Pet location luck stat percentage    |
-|- Pet Location Scale Percentage|`%inventory.pet.location_scale_percent%`  |  ✔️  |   ✔️    |Pet location scale stat percentage   |
-|- Pet Climate Luck Percentage  |`%inventory.pet.climate_luck_percent%`    |  ✔️  |   ✔️    |Pet climate luck stat percentage     |
-|- Pet Climate Scale Percentage |`%inventory.pet.climate_scale_percent%`   |  ✔️  |   ✔️    |Pet climate scale stat percentage    |
-|- Pet Location Luck            |`%inventory.pet.location_luck%`           |  ✔️  |   ✔️    |Pet location luck stat               |
-|- Pet Location Scale           |`%inventory.pet.location_scale%`          |  ✔️  |   ✔️    |Pet location scale stat              |
-|- Pet Climate Luck             |`%inventory.pet.climate_luck%`            |  ✔️  |   ✔️    |Pet climate luck stat                |
-|- Pet Climate Scale            |`%inventory.pet.climate_scale%`           |  ✔️  |   ✔️    |Pet climate scale stat               |
-|- Pet NBT Data                 |`%inventory.pet.<key>%`                   |  ✔️  |   ✔️    |Get fishing rod NBT data from key    |
-|Line                           |`%inventory.fishing_rod.line.<fields>%`   |  ~   |   ✔️    |Equipped line                        |
-|- Line Name                    |`%inventory.fishing_rod.line.name%`       |  ❌   |   ✔️    |Line Name                            |
-|- Line NBT Data                |`%inventory.fishing_rod.line.<key>%`      |  ✔️  |   ✔️    |Get line NBT data from key           |
-|Reel                           |`%inventory.fishing_rod.reel.<fields>%`   |  ~   |   ✔️    |Equipped reel                        |
-|- Reel Name                    |`%inventory.fishing_rod.reel.name%`       |  ❌   |   ✔️    |Reel Name                            |
-|- Reel NBT Data                |`%inventory.fishing_rod.reel.<key>%`      |  ✔️  |   ✔️    |Get reel NBT data from key           |
-|Pole                           |`%inventory.fishing_rod.pole.<fields>%`   |  ~   |   ✔️    |Equipped pole                        |
-|- Pole Name                    |`%inventory.fishing_rod.pole.name%`       |  ❌   |   ✔️    |Pole Name                            |
-|- Line NBT Data                |`%inventory.fishing_rod.pole.<key>%`      |  ✔️  |   ✔️    |Get pole NBT data from key           |
-|Current Armor                  |`%inventory.armor.<category>.<fields>%`   |  ~   |   ✔️    |Current armor data                   |
-|- `<category>`                 |                                          |  ~   |   ✔️    |`chestplate, leggings, boots`        |
-|- Armor Name                   |`%inventory.armor.<category>.name%`       |  ❌   |   ✔️    |Armor Name                           |
-|- Armor NBT Data               |`%inventory.armor.<category>.<key>%`      |  ✔️  |   ✔️    |Get armor NBT data from key          |
-|Held Item                      |`%inventory.held_item.<field>%`           |  ✔️  |   ✔️    |Get held item data                   |
-|- Held Item Name               |`%inventory.held_item.name%`              |  ✔️  |   ✔️    |Get held item name                   |
-|- Held Item Tooltip            |`%inventory.held_item.tooltip.<index>%`   |  ✔️  |   ✔️    |Get held item tooltip at line `index`|
-|- Held Item Name               |`%inventory.held_item.<key>%`             |  ✔️  |   ✔️    |Get held item NBT data from key      |
-|Item in inventory              |`%inventory.slot.<index>.<field>%`        |  ✔️  |   ✔️    |Get item data from slot index        |
-|- Item Name                    |`%inventory.slot.<index>.name%`           |  ✔️  |   ✔️    |Get item name                        |
-|- Item Tooltip                 |`%inventory.slot.<index>.tooltip.<index>%`|  ✔️  |   ✔️    |Get item tooltip at line `index`     |
-|- Item Name                    |`%inventory.slot.<index>.<key>%`          |  ✔️  |   ✔️    |Get item NBT data from key           |
+|Field                          |Placeholder                                |Format|Hide Line|Description                             |
+|-------------------------------|-------------------------------------------|:----:|:-------:|----------------------------------------|
+|Empty inventory slots          |`%inventory.empty_slots%`                  |  ✔️  |   ✔️    |Get empty slots in inventory            |
+|Fishing Rod                    |`%inventory.fishing_rod.<fields>%`         |  ❌   |   ✔️    |Fishing rod data                        |
+|- Fishing Rod Name             |`%inventory.fishing_rod.name%`             |  ❌   |   ✔️    |Fishing rod name                        |
+|- Fishing Rod Lore Data        |`%inventory.fishing_rod.lore.<index>%`     |  ❌   |   ✔️    |Fishing rod lore line from `<index>`    |
+|- Fishing Rod NBT Data         |`%inventory.fishing_rod.<key>%`            |  ✔️  |   ✔️    |Get fishing rod NBT data from key       |
+|Current Pet                    |`%inventory.pet.<fields>%`                 |  ❌   |   ✔️    |Current pet data                        |
+|- Pet Name                     |`%inventory.pet.name%`                     |  ❌   |   ✔️    |Pet name                                |
+|- Pet Level                    |`%inventory.pet.level%`                    |  ✔️  |   ✔️    |Pet level                               |
+|- Pet Level Progress           |`%inventory.pet.level_progress%`           |  ✔️  |   ✔️    |Pet level percentage                    |
+|- Pet Rating                   |`%inventory.pet.rating%`                   |  ❌   |   ✔️    |Pet rating                              |
+|- Pet Rating Percentage        |`%inventory.pet.rating_percent%`           |  ✔️  |   ✔️    |Pet rating percentage                   |
+|- Pet Rarity                   |`%inventory.pet.rarity%`                   |  ❌   |   ✔️    |Pet rarity                              |
+|- Pet Location Luck Percentage |`%inventory.pet.location_luck_percent%`    |  ✔️  |   ✔️    |Pet location luck stat percentage       |
+|- Pet Location Scale Percentage|`%inventory.pet.location_scale_percent%`   |  ✔️  |   ✔️    |Pet location scale stat percentage      |
+|- Pet Climate Luck Percentage  |`%inventory.pet.climate_luck_percent%`     |  ✔️  |   ✔️    |Pet climate luck stat percentage        |
+|- Pet Climate Scale Percentage |`%inventory.pet.climate_scale_percent%`    |  ✔️  |   ✔️    |Pet climate scale stat percentage       |
+|- Pet Location Luck            |`%inventory.pet.location_luck%`            |  ✔️  |   ✔️    |Pet location luck stat                  |
+|- Pet Location Scale           |`%inventory.pet.location_scale%`           |  ✔️  |   ✔️    |Pet location scale stat                 |
+|- Pet Climate Luck             |`%inventory.pet.climate_luck%`             |  ✔️  |   ✔️    |Pet climate luck stat                   |
+|- Pet Climate Scale            |`%inventory.pet.climate_scale%`            |  ✔️  |   ✔️    |Pet climate scale stat                  |
+|- Pet Lore Data                |`%inventory.pet.lore.<index>%`             |  ✔️  |   ✔️    |Get fishing rod lore line from `<index>`|
+|- Pet NBT Data                 |`%inventory.pet.<key>%`                    |  ✔️  |   ✔️    |Get fishing rod NBT data from key       |
+|Line                           |`%inventory.fishing_rod.line.<fields>%`    |  ~   |   ✔️    |Equipped line                           |
+|- Line Name                    |`%inventory.fishing_rod.line.name%`        |  ❌   |   ✔️    |Line Name                               |
+|- Line NBT Data                |`%inventory.fishing_rod.line.<key>%`       |  ✔️  |   ✔️    |Get line NBT data from key              |
+|Reel                           |`%inventory.fishing_rod.reel.<fields>%`    |  ~   |   ✔️    |Equipped reel                           |
+|- Reel Name                    |`%inventory.fishing_rod.reel.name%`        |  ❌   |   ✔️    |Reel Name                               |
+|- Reel NBT Data                |`%inventory.fishing_rod.reel.<key>%`       |  ✔️  |   ✔️    |Get reel NBT data from key              |
+|Pole                           |`%inventory.fishing_rod.pole.<fields>%`    |  ~   |   ✔️    |Equipped pole                           |
+|- Pole Name                    |`%inventory.fishing_rod.pole.name%`        |  ❌   |   ✔️    |Pole Name                               |
+|- Line NBT Data                |`%inventory.fishing_rod.pole.<key>%`       |  ✔️  |   ✔️    |Get pole NBT data from key              |
+|Current Armor                  |`%inventory.armor.<category>.<fields>%`    |  ~   |   ✔️    |Current armor data                      |
+|- `<category>`                 |                                           |  ~   |   ✔️    |`chestplate, leggings, boots`           |
+|- Armor Name                   |`%inventory.armor.<category>.name%`        |  ❌   |   ✔️    |Armor Name                              |
+|- Armor Lore Data              |`%inventory.armor.<category>.lore.<index>%`|  ✔️  |   ✔️    |Get armor lore line from `<index>`      |
+|- Armor NBT Data               |`%inventory.armor.<category>.<key>%`       |  ✔️  |   ✔️    |Get armor NBT data from key             |
+|Held Item                      |`%inventory.held_item.<field>%`            |  ✔️  |   ✔️    |Get held item data                      |
+|- Held Item Name               |`%inventory.held_item.name%`               |  ✔️  |   ✔️    |Get held item name                      |
+|- Held Item Lore Data          |`%inventory.held_item.lore.<index>%`       |  ✔️  |   ✔️    |Get held item lore line from `index`    |
+|- Held Item NBT Data           |`%inventory.held_item.<key>%`              |  ✔️  |   ✔️    |Get held item NBT data from key         |
+|Item in inventory              |`%inventory.slot.<index>.<field>%`         |  ✔️  |   ✔️    |Get item data from slot index           |
+|- Item Name                    |`%inventory.slot.<index>.name%`            |  ✔️  |   ✔️    |Get item name                           |
+|- Item Lore Data               |`%inventory.slot.<index>.lore.<index>%`    |  ✔️  |   ✔️    |Get item lore line from `index`         |
+|- Item Name                    |`%inventory.slot.<index>.<key>%`           |  ✔️  |   ✔️    |Get item NBT data from key              |
 
 
 ## Key Bind
@@ -204,50 +205,62 @@ Here you can find all the implemented placeholder fields.
 ## Catch
 > `%catch.<params>%`
 
-|Field                |Placeholder                                     |Format|Hide Line|Description                 |
-|---------------------|------------------------------------------------|:----:|:-------:|----------------------------|
-|Last caught fish          |`%catch.last_caught.<category>.<fields>%`       |  ~   |   ✔️    |Get last caught item        |
-|- `<category>`       |                                                |  ~   |   ✔️    |Category `fish`             |
-|- `.name`            |`%catch.last_caught.<category>.name%`           |  ~   |   ✔️    |Name              |
-|- `.rarity`          |`%catch.last_caught.<category>.rarity.<field>%` |  ~   |   ✔️    |Rarity                      |
-|- `.variant`         |`%catch.last_caught.<category>.variant.<field>%`|  ~   |   ✔️    |Variant                     |
-|- `.size`            |`%catch.last_caught.<category>.size.<field>%`         |  ~   |   ✔️    |Fish size                   |
-|- `.<nbt>`           |`%catch.last_caught.<category>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category  |
-|--- `.name`          |`%catch.last_caught.<category>.<field>.dry_streak.name%`   |  ✔️  |   ✔️    |Name ID of the field        |
-|--- `.icon`          |`%catch.last_caught.<category>.<field>.dry_streak.icon%`   |  ❌   |   ❌    |Text of the field           |
-|--- `.last_drystreak`|`%catch.last_caught.<category>.<field>.dry_streak.last_drystreak%`   |  ✔️  |   ✔️    |Last dry streak of the field|
-|Last caught item          |`%catch.last_caught.<category>.<fields>%`       |  ~   |   ✔️    |Get last caught item        |
-|- `<category>`       |                                                |  ~   |   ✔️    |Category `item`             |
-|- `.name`            |`%catch.last_caught.<category>.<index>.name%`           |  ~   |   ✔️    |Name             |
-|- `.<nbt>`           |`%catch.last_caught.<category>.<index>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category  |
-|--- `.name`          |`%catch.last_caught.<category>.<index>.dry_streak.name%`   |  ✔️  |   ✔️    |Name ID of the field        |
-|--- `.last_drystreak`|`%catch.last_caught.<category>.<index>.dry_streak.last_drystreak%`   |  ✔️  |   ✔️    |Last dry streak of the field|
-|Last caught pet          |`%catch.last_caught.<category>.<fields>%`       |  ~   |   ✔️    |Get last caught item        |
-|- `<category>`       |                                                |  ~   |   ✔️    |Category `pet`             |
-|- `.name`            |`%catch.last_caught.<category>.name%`           |  ~   |   ✔️    |Name              |
-|- `.rarity`          |`%catch.last_caught.<category>.rarity.<field>%` |  ~   |   ✔️    |Rarity                      |
-|- `.rating`         |`%catch.last_caught.<category>.rating.<field>%`|  ~   |   ✔️    |Rating|
-|- `.<nbt>`           |`%catch.last_caught.<category>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category  |
-|--- `.name`          |`%catch.last_caught.<category>.<field>.dry_streak.name%`   |  ✔️  |   ✔️    |Name ID of the field        |
-|--- `.icon`          |`%catch.last_caught.<category>.<field>.dry_streak.icon%`   |  ❌   |   ❌    |Text of the field           |
-|--- `.last_drystreak`|`%catch.last_caught.<category>.<field>.dry_streak.last_drystreak%`   |  ✔️  |   ✔️    |Last dry streak of the field|
+|Field                |Placeholder                                                       |Format|Hide Line|Description                 |
+|---------------------|------------------------------------------------------------------|:----:|:-------:|----------------------------|
+|Last caught fish     |`%catch.last_caught.<category>.<fields>%`                         |  ~   |   ✔️    |Get last caught item        |
+|- `<category>`       |                                                                  |  ~   |   ✔️    |Category `fish`             |
+|- `.name`            |`%catch.last_caught.<category>.name%`                             |  ~   |   ✔️    |Name                        |
+|- `.rarity`          |`%catch.last_caught.<category>.rarity.<field>%`                   |  ~   |   ✔️    |Rarity                      |
+|- `.variant`         |`%catch.last_caught.<category>.variant.<field>%`                  |  ~   |   ✔️    |Variant                     |
+|- `.size`            |`%catch.last_caught.<category>.size.<field>%`                     |  ~   |   ✔️    |Fish size                   |
+|--- `.name`          |`%catch.last_caught.<category>.<field>.dry_streak.name%`          |  ✔️  |   ✔️    |Name ID of the field        |
+|--- `.icon`          |`%catch.last_caught.<category>.<field>.dry_streak.icon%`          |  ❌   |    ❌    |Text of the field           |
+|--- `.last_drystreak`|`%catch.last_caught.<category>.<field>.dry_streak.last_drystreak%`|  ✔️  |   ✔️    |Last dry streak of the field|
+|- `.lore`            |`%catch.last_caught.<category>.lore.<index>%`                     |  ❌   |   ✔️    |Get lore line from `index`  |
+|- `.<nbt>`           |`%catch.last_caught.<category>.<nbt>%`                            |  ~   |   ✔️    |Get NBT data from category  |
+|Last caught item     |`%catch.last_caught.<category>.<fields>%`                         |  ~   |   ✔️    |Get last caught item        |
+|- `<category>`       |                                                                  |  ~   |   ✔️    |Category `item`             |
+|- `.name`            |`%catch.last_caught.<category>.<index>.name%`                     |  ~   |   ✔️    |Name                        |
+|--- `.name`          |`%catch.last_caught.<category>.<index>.dry_streak.name%`          |  ✔️  |   ✔️    |Name ID of the field        |
+|--- `.last_drystreak`|`%catch.last_caught.<category>.<index>.dry_streak.last_drystreak%`|  ✔️  |   ✔️    |Last dry streak of the field|
+|- `.lore`            |`%catch.last_caught.<category>.<index>.lore.<index2>%`            |  ❌   |   ✔️    |Get lore line from `index2` |
+|- `.<nbt>`           |`%catch.last_caught.<category>.<index>.<nbt>%`                    |  ~   |   ✔️    |Get NBT data from category  |
+|Last caught pet      |`%catch.last_caught.<category>.<fields>%`                         |  ~   |   ✔️    |Get last caught item        |
+|- `<category>`       |                                                                  |  ~   |   ✔️    |Category `pet`              |
+|- `.name`            |`%catch.last_caught.<category>.name%`                             |  ~   |   ✔️    |Name                        |
+|- `.rarity`          |`%catch.last_caught.<category>.rarity.<field>%`                   |  ~   |   ✔️    |Rarity                      |
+|- `.rating`          |`%catch.last_caught.<category>.rating.<field>%`                   |  ~   |   ✔️    |Rating                      |
+|--- `.name`          |`%catch.last_caught.<category>.<field>.dry_streak.name%`          |  ✔️  |   ✔️    |Name ID of the field        |
+|--- `.icon`          |`%catch.last_caught.<category>.<field>.dry_streak.icon%`          |  ❌   |    ❌    |Text of the field           |
+|--- `.last_drystreak`|`%catch.last_caught.<category>.<field>.dry_streak.last_drystreak%`|  ✔️  |   ✔️    |Last dry streak of the field|
+|- `.lore`            |`%catch.last_caught.<category>.lore.<index>%`                     |  ❌   |   ✔️    |Get lore line from `index`  |
+|- `.<nbt>`           |`%catch.last_caught.<category>.<nbt>%`                            |  ~   |   ✔️    |Get NBT data from category  |
 
 ## Quest
 > `%quest.<params>%`
 
-|Field                |Placeholder                                     |Format|Hide Line|Description                 |
-|---------------------|------------------------------------------------|:----:|:-------:|----------------------------|
-|Last rewarded pet|`%catch.last_rewarded.<category>.<fields>%`|~|✔️|Get last rewarded pet|
-|- `<category>`       |                                                |  ~   |   ✔️    |Category `pet`             |
-|- `.name`            |`%catch.last_rewarded.<category>.name%`           |  ~   |   ✔️    |Name              |
-|- `.rarity`          |`%catch.last_rewarded.<category>.rarity%` |  ~   |   ✔️    |Rarity                      |
-|- `.rating`         |`%catch.last_rewarded.<category>.rating%`|  ~   |   ✔️    |Rating|
-|- `.<nbt>`           |`%catch.last_caught.<category>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category  |
-|Last rewarded item|`%catch.last_rewarded.<category>.<index>.<fields>%`|~|✔️|Get last rewarded item|
-|- `<category>`       |                                                |  ~   |   ✔️    |Category `item`             |
-|- `.name`            |`%catch.last_rewarded.<category>.<index>.name%`           |  ~   |   ✔️    |Name              |
-|- `.rarity`          |`%catch.last_rewarded.<category>.<index>.amount%` |  ~   |   ✔️    |Stack amount                      |
-|- `.<nbt>`           |`%catch.last_caught.<category>.<index>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category  |
+|Field             |Placeholder                                             |Format|Hide Line|Description                  |
+|------------------|--------------------------------------------------------|:----:|:-------:|-----------------------------|
+|Last rewarded pet |`%catch.last_rewarded.<category>.<fields>%`             |  ~   |   ✔️    |Get last rewarded pet        |
+|- `<category>`    |                                                        |  ~   |   ✔️    |Category `pet`               |
+|- `.name`         |`%catch.last_rewarded.<category>.name%`                 |  ~   |   ✔️    |Name                         |
+|- `.rarity`       |`%catch.last_rewarded.<category>.rarity%`               |  ~   |   ✔️    |Rarity                       |
+|- `.rating`       |`%catch.last_rewarded.<category>.rating%`               |  ~   |   ✔️    |Rating                       |
+|- `.lore`         |`%catch.last_rewarded.<category>.lore.<index>%`         |  ~   |   ✔️    |Get Lore line from `<index>` |
+|- `.<nbt>`        |`%catch.last_caught.<category>.<nbt>%`                  |  ~   |   ✔️    |Get NBT data from category   |
+|Last rewarded item|`%catch.last_rewarded.<category>.<index>.<fields>%`     |  ~   |   ✔️    |Get last rewarded item       |
+|- `<category>`    |                                                        |  ~   |   ✔️    |Category `item`              |
+|- `.name`         |`%catch.last_rewarded.<category>.<index>.name%`         |  ~   |   ✔️    |Name                         |
+|- `.rarity`       |`%catch.last_rewarded.<category>.<index>.amount%`       |  ~   |   ✔️    |Stack amount                 |
+|- `.lore`         |`%catch.last_rewarded.<category>.<index>.lore.<index2>%`|  ~   |   ✔️    |Get Lore line from `<index2>`|
+|- `.<nbt>`        |`%catch.last_caught.<category>.<index>.<nbt>%`          |  ~   |   ✔️    |Get NBT data from category   |
+
+## Screen
+> `%screen.<params>%`
+
+|Field                   |Placeholder           |Format|Hide Line|Description                 |
+|------------------------|----------------------|:----:|:-------:|----------------------------|
+|Last visited screen name|`%screen.last_screen%`|  ~   |   ✔️    |Get last visited screen name|
 
 ## Constant Data
 > `%constant_data.<params>%`
@@ -283,25 +296,26 @@ Here you can find all the implemented placeholder fields.
 |- `.max`    |`%quest_data.data.<index>.max%`    |  ✔️  |   ✔️    |Quest type needed amount          |
 |- `.current`|`%quest_data.data.<index>.current%`|  ✔️  |   ✔️    |Quest type current amount         |
 
+
 ## Stats Data
 > `%stats_data.<params>%`
 
-| Field             | Placeholder                                        | Format | Hide Line | Description                      |
-|-------------------|----------------------------------------------------|:------:|:---------:|----------------------------------|
-| Fish Total Caught | `%stats_data.data.fish.total%`                     |    ✔️   |     ✔️     | Total caught fish                |
-| Fish Data         | `%stats_data.data.fish.<category>.<field>.<type>%` |    ✔️   |     ✔️     | Gets fish field stat of category |
-| - `<category>`    |                                                    |    ✔️   |     ✔️     | `rarity, size, variant`          |
-| - `<field>`       |                                                    |    ✔️   |     ✔️     | `common, baby, albino, below average, sickly 🥀...`        |
-| - `<type>`        |                                                    |    ✔️   |     ✔️     | `count, dry_streak`              |
-| Pet Total Caught  | `%stats_data.data.pet.total%`                      |    ✔️   |     ✔️     | Total caught pets                |
-| Pet Dry streak    | `%stats_data.data.pet.dry_streak%`                 |    ✔️   |     ✔️     | Dry streak since last pet caught |
-| Pet Data          | `%stats_data.data.pet.<category>.<field>.<type>%`  |    ✔️   |     ✔️     | Gets pets field stat of category |
-| - `<category>`    |                                                    |    ✔️   |     ✔️     | `rarity, rating`                 |
-| - `<field>`       |                                                    |    ✔️   |     ✔️     | `common, excellent...`           |
-| - `<type>`        |                                                    |    ✔️   |     ✔️     | `count, dry_streak`              |
-| Item Data         | `%stats_data.data.item.<category>.<type>%`         |    ✔️   |     ✔️     | Gets item field stat of category |
-| - `<category>`    |                                                    |    ✔️   |     ✔️     | `armorShard, package...`         |
-| - `<type>`        |                                                    |    ✔️   |     ✔️     | `count, dry_streak`              |
+|Field            |Placeholder                                       |Format|Hide Line|Description                                        |
+|-----------------|--------------------------------------------------|:----:|:-------:|---------------------------------------------------|
+|Fish Total Caught|`%stats_data.data.fish.total%`                    |  ✔️  |   ✔️    |Total caught fish                                  |
+|Fish Data        |`%stats_data.data.fish.<category>.<field>.<type>%`|  ✔️  |   ✔️    |Gets fish field stat of category                   |
+|- `<category>`   |                                                  |  ✔️  |   ✔️    |`rarity, size, variant`                            |
+|- `<field>`      |                                                  |  ✔️  |   ✔️    |`common, baby, albino, below average, sickly 🥀...`|
+|- `<type>`       |                                                  |  ✔️  |   ✔️    |`count, dry_streak`                                |
+|Pet Total Caught |`%stats_data.data.pet.total%`                     |  ✔️  |   ✔️    |Total caught pets                                  |
+|Pet Dry streak   |`%stats_data.data.pet.dry_streak%`                |  ✔️  |   ✔️    |Dry streak since last pet caught                   |
+|Pet Data         |`%stats_data.data.pet.<category>.<field>.<type>%` |  ✔️  |   ✔️    |Gets pets field stat of category                   |
+|- `<category>`   |                                                  |  ✔️  |   ✔️    |`rarity, rating`                                   |
+|- `<field>`      |                                                  |  ✔️  |   ✔️    |`common, excellent...`                             |
+|- `<type>`       |                                                  |  ✔️  |   ✔️    |`count, dry_streak`                                |
+|Item Data        |`%stats_data.data.item.<category>.<type>%`        |  ✔️  |   ✔️    |Gets item field stat of category                   |
+|- `<category>`   |                                                  |  ✔️  |   ✔️    |`armorShard, package...`                           |
+|- `<type>`       |                                                  |  ✔️  |   ✔️    |`count, dry_streak`                                |
 
 ## Crew Data
 > `%crew_data.<params>%`
@@ -316,10 +330,13 @@ Here you can find all the implemented placeholder fields.
 ## Tracker Data
 > `%tracker_data.<params>%`
 
-|Field      |Placeholder                       |Format|Hide Line|Description                      |
-|-----------|----------------------------------|:----:|:-------:|---------------------------------|
-|Tracker Data  |`%tracker_data.data.<tracker>.<field>%`|  ~   |   ✔️    |Gets `field` data from `tracker`|
-|- `.value`    |`%tracker_data.data.<tracker>.value%`     |  ✔️  |   ✔️    |Current value                 |
+|Field         |Placeholder                                           |Format|Hide Line|Description                     |
+|--------------|------------------------------------------------------|:----:|:-------:|--------------------------------|
+|Tracker Data  |`%tracker_data.data.<tracker>.<field>%`               |  ~   |   ✔️    |Gets `field` data from `tracker`|
+|- `.value`    |`%tracker_data.data.<tracker>.value%`                 |  ✔️  |   ✔️    |Current value                   |
+|- `.itemstack`|`%tracker_data.data.<tracker>.itemstack.<field>%`     |  ✔️  |   ✔️    |Current itemstack               |
+|--- `.lore`   |`%tracker_data.data.<tracker>.itemstack.lore.<index>%`|  ❌  |   ✔️    |Get lore line from `index`      |
+|--- `.nbt`    |`%tracker_data.data.<tracker>.itemstack.<nbt>%`|  ❌  |   ✔️    |Get NBT data from itemstack     |
 
 
 # Boolean Placeholders
@@ -462,6 +479,19 @@ Here you can find all the implemented placeholder fields.
 ###  Example
 > `index_of.(<chat.trigger.Chat>,a)`
 > Find the index of character a in %chat.trigger.Chat%
+
+## Repeat
+> `%repeat.(<params>)%`
+
+|Field      |Placeholder          |Format|Hide Line|Description                                                                                         |
+|-----------|---------------------|:----:|:-------:|----------------------------------------------------------------------------------------------------|
+|Repeat   |`index_of.(<value>,<count>)`| N/A  |   ✔️    |Returns the repeated <value> <count> times                                  |
+|- `<value>`|                     | N/A  |   ✔️    |Must be plain text or placeholder. Use angle brackets (`< >`) to mark placeholders. Do not insert `% %`|
+|- `<count>`|                     | N/A  |   ✔️    |Must be plain text or placeholder. Use angle brackets (`< >`) to mark placeholders. Do not insert `% %`|
+
+###  Example
+> `repeat.(<chat.trigger.Chat>,4)`
+> Return `<chat.trigger.Chat>` repeated `4` times as a concatenated text
 
 # Math Placeholders
 
