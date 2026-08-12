@@ -1,4 +1,5 @@
 
+
 Here you can find all the implemented placeholder fields.
 
 `Format` The text can be colored using color/formatting codes. Otherwise it uses the original color or is plain white
@@ -10,13 +11,15 @@ Here you can find all the implemented placeholder fields.
 ## Boss Bar
 > `%boss_bar.<params>%`
 
-| Field        | Placeholder               | Format | Hide Line | Description             |
-|--------------|---------------------------|:------:|:---------:|-------------------------|
-| Location     | `%boss_bar.location%`     |    ❌   |     ✔️     | Location                |
-| Weather      | `%boss_bar.weather%`      |    ❌   |     ✔️     | Weather at location     |
-| Time         | `%boss_bar.time%`         |    ❌   |     ✔️     | Time at location        |
-| Temperature  | `%boss_bar.temperature%`  |    ❌   |     ✔️     | Temperature at location |
-| Sub Location | `%boss_bar.sub_location%` |    ❌   |     ❌     | Sub location if exist   |
+|Field                 |Placeholder                        |Format|Hide Line|Description                    |
+|----------------------|-----------------------------------|:----:|:-------:|-------------------------------|
+|Location              |`%boss_bar.location%`              |  ❌   |   ✔️    |Location                       |
+|Weather               |`%boss_bar.weather%`               |  ❌   |   ✔️    |Weather at location            |
+|Time                  |`%boss_bar.time%`                  |  ❌   |   ✔️    |Time at location               |
+|Temperature           |`%boss_bar.temperature%`           |  ❌   |   ✔️    |Temperature at location        |
+|Sub Location          |`%boss_bar.sub_location%`          |  ❌   |    ❌    |Sub location if exist          |
+|Community Goal Current|`%boss_bar.community_goal.current%`|  ❌   |    ❌    |Current value of community goal|
+|Community Goal Max    |`%boss_bar.community_goal.max%`    |  ❌   |    ❌    |Community goal to reach        |
 
 ## Player
 > `%player.<params>%`
