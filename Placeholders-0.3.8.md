@@ -1719,3 +1719,6 @@
 ### Formatting codes
 - You can use vanilla formatting codes to color text. Formatting codes do not work _inside_ placeholders.
 - `&#RRGGBB` also works for better customizability.
+
+### Strings as parameters
+- Place strings between `""` to notate it as a string. `e.g. "Hello World". The space between Hello and World would have been lost if it wasnt quoted`
