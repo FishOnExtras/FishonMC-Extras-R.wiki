@@ -1,3 +1,4 @@
+# Placeholders
 <details>
 <summary>Schema</summary>
 
@@ -1709,3 +1710,12 @@
 ```
 
 </details>
+
+# FAQ
+### Hiding lines
+- The full text line will be hidden if one of the valid placeholders inside the text returns no information.
+- You can also hide a full text line by using the `hide.line.()` function and passing a boolean as parameter.
+
+### Formatting codes
+- You can use vanilla formatting codes to color text. Formatting codes do not work _inside_ placeholders.
+- &#RRGGBB also works for better customizability.
