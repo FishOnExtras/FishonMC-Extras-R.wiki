@@ -1718,4 +1718,4 @@
 
 ### Formatting codes
 - You can use vanilla formatting codes to color text. Formatting codes do not work _inside_ placeholders.
-- &#RRGGBB also works for better customizability.
+- `&#RRGGBB` also works for better customizability.
