@@ -1,5 +1,5 @@
-<details>
-```javascript
-console.log("")
 ```
-</details>
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
