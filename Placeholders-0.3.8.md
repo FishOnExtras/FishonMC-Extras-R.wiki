@@ -1,6 +1,6 @@
 <details>
 <summary>Schema</summary>
-```
+```javascript
 {
   "uppercase": {
     "signature": "uppercase.(value: string|component): dynamic",
@@ -1370,7 +1370,7 @@
 
 <details>
 <summary>List</summary>
-```json
+```javascript
 {
   "uppercase": [
     "uppercase.()"
