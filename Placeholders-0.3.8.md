@@ -1717,7 +1717,7 @@
 - You can also hide a full text line by using the `hide.line.()` function and passing a boolean as parameter.
 
 ### Formatting codes
-- You can use vanilla formatting codes to color text. Formatting codes do not work _inside_ placeholders.
+- You can use vanilla formatting codes (Prefix is `&` not `§`) to color text. Formatting codes do not work _inside_ placeholders.
 - `&#RRGGBB` also works for better customizability.
 
 ### Strings as parameters
