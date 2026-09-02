@@ -1722,3 +1722,6 @@
 
 ### Strings as parameters
 - Place strings between `""` to notate it as a string. `e.g. "Hello World". The space between Hello and World would have been lost if it wasnt quoted.`
+
+### Condition/Expression
+- Make sure there is only 2 parameters for each condition/expression. So A is left side and B is right side, e.g. `A+B`, `A/B`, `A<B`, `A>B`
