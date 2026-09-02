@@ -1,4 +1,4 @@
-# Placeholders
+# Placeholders (0.3.8+)
 <details>
 <summary>Schema</summary>
 
