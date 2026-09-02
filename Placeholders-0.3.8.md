@@ -1721,4 +1721,4 @@
 - `&#RRGGBB` also works for better customizability.
 
 ### Strings as parameters
-- Place strings between `""` to notate it as a string. `e.g. "Hello World". The space between Hello and World would have been lost if it wasnt quoted`
+- Place strings between `""` to notate it as a string. `e.g. "Hello World". The space between Hello and World would have been lost if it wasnt quoted.`
