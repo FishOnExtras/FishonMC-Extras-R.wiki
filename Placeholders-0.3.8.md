@@ -165,11 +165,41 @@
       }
     ]
   },
+  "replace": {
+    "signature": "replace.(value: string|component, target: string, replacement: string): dynamic",
+    "returns": "dynamic",
+    "description": "Replaces each target substring inside the value string with the specified replacement string. The replacement proceeds from the beginning of the string to the end.",
+    "params": [
+      {
+        "name": "value",
+        "type": "string|component"
+      },
+      {
+        "name": "target",
+        "type": "string"
+      },
+      {
+        "name": "replacement",
+        "type": "string"
+      }
+    ]
+  },
   "screen": {
     "last_screen": {
       "returns": "component",
       "description": "Returns the name of the last screen visited."
     }
+  },
+  "is_infinite": {
+    "signature": "is_infinite.(value: number): boolean",
+    "returns": "boolean",
+    "description": "Returns true if the specified number is infinitely large in magnitude.",
+    "params": [
+      {
+        "name": "value",
+        "type": "number"
+      }
+    ]
   },
   "quest": {
     "last_rewarded": {
@@ -520,6 +550,17 @@
       }
     ]
   },
+  "is_nan": {
+    "signature": "is_nan.(value: number): boolean",
+    "returns": "boolean",
+    "description": "Returns true if the specified number is a Not-a-Number (NaN) value.",
+    "params": [
+      {
+        "name": "value",
+        "type": "number"
+      }
+    ]
+  },
   "shorten_number": {
     "signature": "shorten_number.(value: number): string",
     "returns": "string",
@@ -592,6 +633,10 @@
         "max": {
           "returns": "number",
           "description": "Returns the amount needed for the goal of the quest at the specified index slot."
+        },
+        "has_quest": {
+          "returns": "boolean",
+          "description": "Returns whether the start at the specified index has a quest."
         }
       }
     }
@@ -1151,6 +1196,26 @@
       }
     ]
   },
+  "last_index_of": {
+    "signature": "last_index_of.(value: string|component, search: string|component, from_index?: number): number",
+    "returns": "number",
+    "description": "Returns the index within this string of the last occurrence of the specified search value, or searching backward starting at the specified from_index index.",
+    "params": [
+      {
+        "name": "value",
+        "type": "string|component"
+      },
+      {
+        "name": "search",
+        "type": "string|component"
+      },
+      {
+        "name": "from_index",
+        "type": "number",
+        "optional": true
+      }
+    ]
+  },
   "player": {
     "level": {
       "returns": "number",
@@ -1260,6 +1325,17 @@
       }
     ]
   },
+  "length": {
+    "signature": "length.(value: string|component): number",
+    "returns": "number",
+    "description": "Returns the length of the specified value",
+    "params": [
+      {
+        "name": "value",
+        "type": "string|component"
+      }
+    ]
+  },
   "profile_data": {
     "data": {
       "has_imported_stats": {
@@ -1296,6 +1372,17 @@
       {
         "name": "suffix",
         "type": "string|component"
+      }
+    ]
+  },
+  "format_fancy_boolean": {
+    "signature": "format_fancy_boolean.(value: boolean): component",
+    "returns": "component",
+    "description": "Returns a prettier version of a boolean. (It is formatted and thus is not a valid boolean as value)",
+    "params": [
+      {
+        "name": "value",
+        "type": "boolean"
       }
     ]
   },
@@ -1411,8 +1498,14 @@
   "is_blank": [
     "is_blank.()"
   ],
+  "replace": [
+    "replace.()"
+  ],
   "screen": [
     "screen.last_screen"
+  ],
+  "is_infinite": [
+    "is_infinite.()"
   ],
   "quest": [
     "quest.last_rewarded.item.<index>.amount",
@@ -1497,6 +1590,9 @@
   "clamp": [
     "clamp.()"
   ],
+  "is_nan": [
+    "is_nan.()"
+  ],
   "shorten_number": [
     "shorten_number.()"
   ],
@@ -1516,7 +1612,8 @@
   "quest_data": [
     "quest_data.data.<index>.current",
     "quest_data.data.<index>.goal",
-    "quest_data.data.<index>.max"
+    "quest_data.data.<index>.max",
+    "quest_data.data.<index>.has_quest"
   ],
   "crew_data": [
     "crew_data.data.<index>.name",
@@ -1648,6 +1745,9 @@
   "floor": [
     "floor.()"
   ],
+  "last_index_of": [
+    "last_index_of.()"
+  ],
   "player": [
     "player.level",
     "player.pos.x",
@@ -1676,6 +1776,9 @@
   ],
   "max": [
     "max.()"
+  ],
+  "length": [
+    "length.()"
   ],
   "profile_data": [
     "profile_data.data.has_imported_stats",
