@@ -1,1 +1,1 @@
-Welcome to the FishonMC-Extras-R wiki!
+The wiki has been moved to https://fishonextras.github.io/FishonMC-Extras-R-Wiki/
